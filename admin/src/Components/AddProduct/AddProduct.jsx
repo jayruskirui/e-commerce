@@ -29,7 +29,7 @@ const AddProduct = () => {
         let formData = new FormData();
         formData.append('product', image)
 
-        await fetch('http://localhost:4000/upload',{
+        await fetch('https://my-app-backend-lime.vercel.app/upload',{
             method: 'POST',
             headers:{
                 Accept:'application/json',
@@ -42,7 +42,7 @@ const AddProduct = () => {
             product.image = responseData.image_url;
             console.log("here is my final", product);
 
-            await fetch('http://localhost:4000/addproduct',{
+            await fetch('https://my-app-backend-lime.vercel.app/addproduct',{
               method:'POST',
               headers:{
                 Accept: 'application/json',

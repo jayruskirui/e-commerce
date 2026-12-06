@@ -76,7 +76,7 @@ Create a `.env` file in the root directory.
 Example:
 
 ```env
-VITE_API_URL=http://localhost:4000
+VITE_API_URL=https://my-app-backend-lime.vercel.app
 ```
 
 Update the URL according to your backend server.

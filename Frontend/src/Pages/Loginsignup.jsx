@@ -18,7 +18,7 @@ const changeHandler = (e) => {
 const login = async () => {
   console.log('login', formData);
   let responseData;
-  await fetch('https://my-app-backend-lime.vercel.app//login', {
+  await fetch('https://my-app-backend-lime.vercel.app/login', {
     method: 'POST',
     headers: {
       Accept: 'application/form-data',
@@ -38,7 +38,7 @@ const login = async () => {
 
 const signup = async () => {
 
-  const API_URL = import.meta.env?.VITE_API_URL || process.env.REACT_APP_API_URL || 'https://my-app-backend-lime.vercel.app/';
+  const API_URL = import.meta.env?.VITE_API_URL || process.env.REACT_APP_API_URL || 'https://my-app-backend-lime.vercel.app';
 
    
   console.log('signup', formData);

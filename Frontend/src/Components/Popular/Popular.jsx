@@ -8,7 +8,7 @@ const Popular = () => {
 const [popularProducts, setPopularProducts] = useState([]);
 
 useEffect(() => {
-    const API_URL = import.meta.env?.VITE_API_URL || process.env.REACT_APP_API_URL || 'https://my-app-backend-lime.vercel.app/';
+    const API_URL = import.meta.env?.VITE_API_URL || process.env.REACT_APP_API_URL || 'https://my-app-backend-lime.vercel.app';
 
     fetch(`${API_URL}/popularinwomen`)
         .then((response) => response.json())
