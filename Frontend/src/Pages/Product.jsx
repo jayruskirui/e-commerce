@@ -12,6 +12,10 @@ const Product = () => {
   // console.log("all products:", all_product);
   // console.log("product ID:", productId);
   const product = all_product.find((e) => e.id === Number(productId));
+
+  if (!product) {
+  return <div>Loading...</div>;
+}
   // console.log("found product:", product);
   return (
     <div>
