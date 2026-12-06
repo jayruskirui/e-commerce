@@ -42,7 +42,7 @@ const upload = multer({storage:storage})
 
 // creating upload endpoint for images
 
-app.use('/images' ,express.static('upload/images'))
+app.use('/images', express.static(path.join(__dirname, 'upload', 'images')))
 
 app.post('/upload', upload.single('product'), (req,res)=>{
     res.json({
@@ -278,10 +278,14 @@ app.post('/getcart', fetchUser, async (req,res) => {
 
 
 
-app.listen(port, (error) => {
-    if (!error) {
-        console.log("Server running on Port " + port)
-    } else {
-        console.log("Error: " + error)
-    }
-})
+if (!process.env.VERCEL) {
+    app.listen(port, (error) => {
+        if (!error) {
+            console.log("Server running on Port " + port)
+        } else {
+            console.log("Error: " + error)
+        }
+    })
+}
+
+module.exports = app;
